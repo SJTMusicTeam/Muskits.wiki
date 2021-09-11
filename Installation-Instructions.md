@@ -40,7 +40,7 @@ $ cd <Muskits-root>/tools
 $ CONDA_TOOLS_DIR=$(dirname ${CONDA_EXE})/..
 $ ./setup_anaconda.sh ${CONDA_TOOLS_DIR} [conda-env-name] [python-version]
 # e.g.
-$ ./setup_anaconda.sh ${CONDA_TOOLS_DIR} svs 3.8
+$ ./setup_anaconda.sh ${CONDA_TOOLS_DIR} muskit 3.8
 ```
 
 * Option B: Setup system Python environment
